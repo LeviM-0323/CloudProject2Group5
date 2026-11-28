@@ -34,9 +34,21 @@
 
           <input type="email" id="email" class="form-control" required />
 
-          <label for="course" class="form-label mt-3"> Organization </label>
+          <label for="phone" class="form-label mt-3"> Phone Number </label>
 
-          <input type="text" id="course" class="form-control" required />
+          <input type="text" id="phone" class="form-control" required />
+
+          <label for="availability" class="form-label mt-3"> Availability </label>
+
+          <input type="text" id="availability" class="form-control" required />
+
+          <label for="preferredRole" class="form-label mt-3"> Preferred Role </label>
+
+          <input type="text" id="preferredRole" class="form-control" required />
+
+          <label for="status" class="form-label mt-3"> Status </label>
+
+          <input type="text" id="status" class="form-control" required />
 
           <button type="submit" class="btn btn-primary mt-4 w-100">
             Save Information
@@ -53,12 +65,15 @@
           <table class="table table-bordered table-striped">
             <thead class="table-dark">
               <tr>
-                <th>Volunteer Name</th>
+                <th>Full Name</th>
                 <th>Email</th>
-                <th>Organization</th>
+                <th>Phone Number</th>
+                <th>Availability</th>
+                <th>Preferred Role</th>
+                <th>Status</th>
+                <th>Actions</th>
               </tr>
             </thead>
-
             <tbody id="volunteerRows"></tbody>
           </table>
         </div>

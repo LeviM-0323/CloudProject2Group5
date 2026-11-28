@@ -3,12 +3,12 @@
    =================================== */
 
 body {
-  background-color: #f5f6fa;
+  background-color: #f5f6fa1e;
   font-family: Arial, sans-serif;
 }
 
 h2 {
-  color: #253858;
+  color: #ff000086;
   font-weight: 600;
 }
 
@@ -18,8 +18,8 @@ h2 {
 }
 
 .form-control:focus {
-  border-color: #0d6efd;
-  box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, 0.15);
+  border-color: #fd0d0d;
+  box-shadow: 0 0 0 0.15rem rgb(255, 255, 255);
 }
 
 .btn-primary {
