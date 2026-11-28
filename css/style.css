@@ -1,0 +1,98 @@
+/* ===================================
+   EXISTING APPLICATION STYLES
+   =================================== */
+
+body {
+  background-color: #f5f6fa;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  color: #253858;
+  font-weight: 600;
+}
+
+.card {
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+}
+
+.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, 0.15);
+}
+
+.btn-primary {
+  font-weight: 500;
+}
+
+/* ===================================
+   NEW: AUTHENTICATION PAGE STYLES
+   =================================== */
+
+/* Center the login and registration cards */
+.auth-container {
+  max-width: 450px;
+  margin: 60px auto;
+}
+
+/* Login and registration card */
+.auth-card {
+  padding: 30px;
+}
+
+/* Authentication page heading */
+.auth-title {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Authentication form buttons */
+.auth-btn {
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* Login and registration navigation links */
+.auth-link {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* ===================================
+   NEW: AUTHENTICATED USER STYLES
+   =================================== */
+
+/* Display the signed-in user's email */
+#userEmail {
+  font-size: 14px;
+  color: #555;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+/* Logout button */
+#logoutButton {
+  min-width: 90px;
+}
+
+/* ===================================
+   NEW: STATUS MESSAGE STYLES
+   =================================== */
+
+/* Login and registration feedback messages */
+.auth-message {
+  margin-top: 15px;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Authentication error messages */
+.auth-error {
+  color: #dc3545;
+}
+
+/* Authentication success messages */
+.auth-success {
+  color: #198754;
+}

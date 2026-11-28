@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register - Community Volunteer Manager</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="container auth-container mt-5">
+      <h2 class="mb-4">Create Account</h2>
+      <div class="card p-4">
+        <form id="registerForm">
+          <label class="form-label" for="email">Email</label>
+          <input id="email" type="email" class="form-control" required />
+          <label class="form-label mt-3" for="password"
+            >Password (minimum 6 characters)</label
+          >
+          <input
+            id="password"
+            type="password"
+            class="form-control"
+            minlength="6"
+            required
+          />
+          <label class="form-label mt-3" for="confirmPassword"
+            >Confirm Password</label
+          >
+          <input
+            id="confirmPassword"
+            type="password"
+            class="form-control"
+            minlength="6"
+            required
+          />
+          <button
+            id="registerButton"
+            type="submit"
+            class="btn btn-primary mt-4"
+          >
+            Register
+          </button>
+        </form>
+        <div id="message" class="mt-3 text-danger" role="alert"></div>
+        <p class="mt-3 mb-0">
+          Already registered? <a href="login.html">Sign in</a>
+        </p>
+      </div>
+    </main>
+    <script type="module" src="backend/register.js"></script>
+  </body>
+</html>
