@@ -1,98 +1,74 @@
-/* ===================================
-   EXISTING APPLICATION STYLES
-   =================================== */
-
-body {
-  background-color: #f5f6fa1e;
-  font-family: Arial, sans-serif;
+:root {
+  --bg-page: #f4f6f9;
+  --surface-card: #ffffff;
+  --text-primary: #1f2937;
+  --text-muted: #6b7280;
+  --border-subtle: #e5e7eb;
+  --accent-primary: #0d6efd;
+  --accent-hover: #0b5ed7;
 }
 
-h2 {
-  color: #ff000086;
-  font-weight: 600;
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  min-height: 100vh;
+}
+
+/* Centred card layout for Sign In and Create Account pages */
+.auth-container {
+  max-width: 440px;
 }
 
 .card {
-  border-radius: 10px;
-  border: 1px solid #e0e0e0;
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
 }
 
-.form-control:focus {
-  border-color: #fd0d0d;
-  box-shadow: 0 0 0 0.15rem rgb(255, 255, 255);
+.form-label {
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 0.35rem;
 }
 
-.btn-primary {
+.form-control,
+.form-select {
+  border-radius: 8px;
+  border-color: #cbd5e1;
+  padding: 0.55rem 0.75rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+.btn {
+  border-radius: 8px;
   font-weight: 500;
 }
 
-/* ===================================
-   NEW: AUTHENTICATION PAGE STYLES
-   =================================== */
-
-/* Center the login and registration cards */
-.auth-container {
-  max-width: 450px;
-  margin: 60px auto;
+/* Volunteer records table polish */
+.table-responsive {
+  border-radius: 8px;
 }
 
-/* Login and registration card */
-.auth-card {
-  padding: 30px;
+.table thead th {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
 }
 
-/* Authentication page heading */
-.auth-title {
-  text-align: center;
-  margin-bottom: 25px;
+.table tbody td {
+  vertical-align: middle;
 }
 
-/* Authentication form buttons */
-.auth-btn {
-  width: 100%;
-  margin-top: 20px;
-}
-
-/* Login and registration navigation links */
-.auth-link {
-  text-align: center;
-  margin-top: 20px;
-}
-
-/* ===================================
-   NEW: AUTHENTICATED USER STYLES
-   =================================== */
-
-/* Display the signed-in user's email */
 #userEmail {
-  font-size: 14px;
-  color: #555;
+  font-size: 0.9rem;
+  color: var(--text-muted);
   font-weight: 500;
-  overflow-wrap: anywhere;
-}
-
-/* Logout button */
-#logoutButton {
-  min-width: 90px;
-}
-
-/* ===================================
-   NEW: STATUS MESSAGE STYLES
-   =================================== */
-
-/* Login and registration feedback messages */
-.auth-message {
-  margin-top: 15px;
-  font-size: 14px;
-  text-align: center;
-}
-
-/* Authentication error messages */
-.auth-error {
-  color: #dc3545;
-}
-
-/* Authentication success messages */
-.auth-success {
-  color: #198754;
 }
