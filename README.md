@@ -1,6 +1,6 @@
 # CloudProject2Group5 — Community Volunteer Management System
 
-A cloud-based web application developed for **INFO-3172 (Leveraging the Cloud) — Group Project 2** that enables community organizations, charities, and nonprofits to manage volunteer registrations, contact details, availability, and role assignments in real time.
+A cloud-based web application developed for **INFO-3172 (Leveraging the Cloud) -- Group Project 2** that enables community organizations, charities, and nonprofits to manage volunteer registrations, contact details, availability, and role assignments in real time.
 
 ---
 
