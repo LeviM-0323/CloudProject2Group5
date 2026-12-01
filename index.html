@@ -26,29 +26,51 @@
 
       <div class="card p-4">
         <form id="volunteerForm">
-          <label for="name" class="form-label"> Name </label>
+          <label for="name" class="form-label"> Full Name </label>
 
-          <input type="text" id="name" class="form-control" required />
+          <input type="text" id="name" class="form-control" autocomplete="name" required />
 
           <label for="email" class="form-label mt-3"> Email </label>
 
-          <input type="email" id="email" class="form-control" required />
+          <input type="email" id="email" class="form-control" autocomplete="email" required />
 
           <label for="phone" class="form-label mt-3"> Phone Number </label>
 
-          <input type="text" id="phone" class="form-control" required />
+          <input type="tel" id="phone" class="form-control" autocomplete="tel" required />
 
           <label for="availability" class="form-label mt-3"> Availability </label>
 
-          <input type="text" id="availability" class="form-control" required />
+          <select id="availability" class="form-select" required>
+            <option value="" disabled selected>Select availability</option>
+            <option value="Weekdays">Weekdays</option>
+            <option value="Weekends">Weekends</option>
+            <option value="Both">Both</option>
+          </select>
 
           <label for="preferredRole" class="form-label mt-3"> Preferred Role </label>
 
-          <input type="text" id="preferredRole" class="form-control" required />
+          <input
+            type="text"
+            id="preferredRole"
+            class="form-control"
+            list="preferredRoleOptions"
+            required
+          />
+          <datalist id="preferredRoleOptions">
+            <option value="Registration"></option>
+            <option value="Event Support"></option>
+            <option value="Food Distribution"></option>
+            <option value="Fundraising"></option>
+            <option value="Any"></option>
+          </datalist>
 
           <label for="status" class="form-label mt-3"> Status </label>
 
-          <input type="text" id="status" class="form-control" required />
+          <select id="status" class="form-select" required>
+            <option value="" disabled selected>Select status</option>
+            <option value="Active">Active</option>
+            <option value="Inactive">Inactive</option>
+          </select>
 
           <button type="submit" class="btn btn-primary mt-4 w-100">
             Save Information
