@@ -31,6 +31,27 @@ Managing volunteer registrations, availability schedules, and event roles manual
 
 ---
 
+## Vision
+
+### Vision Statement
+Community nonprofits and event coordinators need a fast, reliable way to register volunteers, track availability and preferred roles, and keep active records up to date without relying on scattered spreadsheets or manual page refreshes. The **Community Volunteer Management System** provides a simple, cloud-connected web application backed by Firebase Realtime Database and Firebase Authentication so coordinators can manage volunteer data securely in real time.
+
+### Target Users & Alternatives
+- **Primary Users:** Volunteer coordinators and authorized organization staff managing event sign-ups and records.
+- **Current Alternatives:** Paper sign-up sheets, static spreadsheets, or manual form exports that require frequent manual syncing and lack instant shared updates.
+
+### Core Product Capabilities
+- **Volunteer Onboarding & Records:** Capture volunteer contact details, availability, preferred roles, and active/inactive status in one structured place.
+- **Live Cloud Synchronization:** Automatically reflect additions, edits, and deletions across active sessions in real time.
+- **Controlled Access & Reliability:** Restrict database reads and writes to authenticated users while validating inputs and handling errors clearly.
+
+### Key Risks & Mitigations
+- **Unauthenticated Data Access:** Mitigated by enforcing Firebase Authentication checks in the app and restricting read/write access (`auth != null`) in Firebase Realtime Database Security Rules.
+- **Invalid or Incomplete Entries:** Mitigated by required-field checks, email format validation, confirmation prompts before deletion, and clear error messages.
+- **Credential Exposure in Git:** Mitigated by keeping Firebase configuration clean and never committing private keys, service accounts, or passwords to GitHub.
+
+---
+
 ## Project Structure
 
 ```text
